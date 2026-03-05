@@ -1,0 +1,33 @@
+h1{
+    font-size: 60px;
+    color: #c78b36;
+    text-align: center;
+}
+
+#format{
+    line-height: 25px;
+    text-align: center;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.room{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+.price{
+    color: #fab657;
+    text-align: center;
+}
+
+.fit-img{
+    width: 400px;
+    height: 300px;
+    object-fit: contain;
+}
+
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
